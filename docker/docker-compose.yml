@@ -1,0 +1,29 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:14
+    container_name: etl_postgres
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: bank_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  etl_app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: etl_app
+    depends_on:
+      - postgres
+    volumes:
+      - ..:/app
+    environment:
+      DATABASE_URL: postgresql://user:password@postgres:5432/bank_db
+    command: ["bash", "-c", "while true; do sleep 30; done;"]
+
+volumes:
+  pgdata:
