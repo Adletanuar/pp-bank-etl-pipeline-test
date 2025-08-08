@@ -1,11 +1,31 @@
-# Python
 __pycache__/
 *.py[cod]
-*.env
-
-# Docker
-*.log
-
-# IDE
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+.venv/
+venv/
+ENV/
+env/
 .idea/
 .vscode/
+.dockerignore
+docker-compose.override.yml
+data/raw/*.csv
+data/transformed/
+*.log
+*.tmp
+tmp/
