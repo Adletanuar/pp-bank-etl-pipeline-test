@@ -1,7 +1,7 @@
-# Тестовый pet project ETL Pipeline with Apache Airflow and PostgreSQL
+# Тестовый pet project ETL Pipeline с Apache Airflow и PostgreSQL
 
 
-Проект представляет собой реализацию ETL-пайплайна с использованием Apache Airflow для оркестрации и PostgreSQL в качестве хранилища данных. Основная цель — автоматизация процесса извлечения, трансформации и загрузки данных о транзакциях, включая обработку возможных случаев мошенничества
+Проект представляет собой реализацию ETL-пайплайна с использованием Apache Airflow и PostgreSQL в качестве хранилища данных. 
 . Синтетик данные взяты с kaggle и расширен при помощи faker.
 
 ## Стек технологий
@@ -25,8 +25,9 @@ project/
 └── README.md
 
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/your-username/pp-bank-etl-pipeline-test.git
+   cd pp-bank-etl-pipeline-test
+
 
 docker-compose up --build
 
